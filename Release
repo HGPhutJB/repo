@@ -1,0 +1,21 @@
+Origin: PucPucPuc
+Label: PucPucPuc
+Suite: stable
+Version: 1.0
+Codename: ios
+Architectures: iphoneos-arm
+Components: main
+Description: Repo của PucPucPuc: tweak 2712 (giao diện iOS 26 cho iOS 12)
+Date: Sun, 29 Nov 2026 04:59:06 UTC
+MD5Sum:
+ e25adcaaac97000bcbb8e0a28e649296 13683 Packages
+ 777f80f463352ef649d71884cdb0a8b4 3955 Packages.gz
+ 1b1bb45fd35cce8524f239ca2c40150b 3911 Packages.bz2
+SHA1:
+ 7e7e92f2ca7177fc1880f576cd6d1e5e70eb2832 13683 Packages
+ e6e73997e7ec9a8cb6132d0f3ee3e66b8fbe81fe 3955 Packages.gz
+ 85d5d13213a52a6aece49be4a9ecc7b40b949e61 3911 Packages.bz2
+SHA256:
+ 6f0080e273c0b715d1d75c26d8573ab98cbf0ed8fcd35c902e38379cc821b395 13683 Packages
+ 5c61048b68a8c5ac68d82eea33a54a1b473c494f48e477b0a61dd54f8b5b5057 3955 Packages.gz
+ 724e9114a573d82d76d2c7c97c907f84bf62e560c28bd2c60c5487f982245537 3911 Packages.bz2
