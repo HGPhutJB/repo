@@ -57,15 +57,15 @@ SileoDepiction: https://hgphutjb.github.io/repo/depictions/com.puc.claudemini.js
 Description: Lightweight Gemini and Claude AI chat client for iOS 12+ (rootful) with skins, dark mode, chat wallpapers and alternate app icons. Bring your own API key.
 
 Package: com.puc.mochyios
-Version: 0.18.15
+Version: 0.18.17
 Architecture: iphoneos-arm
 Maintainer: puc <puc@users.noreply.github.com>
 Depends: firmware (>= 12.2)
-Filename: debs/com.puc.mochyios_0.18.15_iphoneos-arm.deb
-Size: 1724590
-MD5sum: dddb822c9c134d118f306884de144912
-SHA1: 82cc6cda4fe11a464ce7f7f0e63ce8a2918c192e
-SHA256: c701a846ef3142f37fbd027c2f18ef19203b90b2881451aed15b2c2f72048410
+Filename: debs/com.puc.mochyios_0.18.17_iphoneos-arm.deb
+Size: 1727786
+MD5sum: 6ce25dc7f267864f7e5fc79c340b3a65
+SHA1: 7dbf44f9ea89e3dc8a372f006dacc0e4f536ad9d
+SHA256: cede2c1ddb09eecef3bf360cf1b1135699fa93674850401203bf0a0bfe0ac160
 Section: Ứng dụng
 Name: Mochy Remake
 Author: puc <puc@users.noreply.github.com>
