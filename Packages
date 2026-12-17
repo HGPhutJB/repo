@@ -19,24 +19,43 @@ SileoDepiction: https://hgphutjb.github.io/repo/depictions/com.cokepokes.appstor
 Description: App Store companion for jailbroken iOS devices
 Priority: optional
 
+Package: com.puc.applibrary
+Version: 1.2.0
+Architecture: iphoneos-arm
+Maintainer: Puc
+Depends: mobilesubstrate, firmware (>= 12.0)
+Filename: debs/com.puc.applibrary_1.2.0_iphoneos-arm.deb
+Size: 50820
+MD5sum: 5a421f20ac0ddc03a365e1828cdd6bd7
+SHA1: e995f30275dc1a5a610a0fbf8324a48d63d1e08c
+SHA256: 21520a027c265cbdf9336e9661dbf6535edda8b90909e8b288b8d585ca6d81ad
+Section: 2712
+Name: LuongBrary
+Author: Puc
+Icon: https://hgphutjb.github.io/repo/icon.png
+Depiction: https://hgphutjb.github.io/repo/depictions/web/com.puc.applibrary.html
+SileoDepiction: https://hgphutjb.github.io/repo/depictions/com.puc.applibrary.json
+Description: App Library (Thư viện ứng dụng) kiểu iOS 14+ cho iOS 12 - trang thật ở cuối Home, vuốt trái ở trang cuối
+Installed-Size: 200
+
 Package: com.puc.battle27
-Version: 1.1.0
+Version: 2.4.0
 Architecture: iphoneos-arm
 Maintainer: PUC
-Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 12.0)
-Filename: debs/com.puc.battle27_1.1.0_iphoneos-arm.deb
-Size: 51346
-MD5sum: b5d974ea0b357825beb91ab42ef3781a
-SHA1: 37fa97290d88d8c40014a98257f98bd4643501d3
-SHA256: 618c06c8ae7dd32224d23b975866c81cc602572c9b1715a33bc79b66234f73c4
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 12.0), preferenceloader
+Filename: debs/com.puc.battle27_2.4.0_iphoneos-arm.deb
+Size: 156734
+MD5sum: 8dba3171462f735a19e8e3239305a950
+SHA1: 261770d18a45b708d17b599841b9c2586a32facc
+SHA256: cf0f6337e79726deb2c228f1572af32fc8e7cb5d347c6eb45d8cd8b3e43133b0
 Section: 2712
 Name: Battle27
 Author: PUC
 Icon: https://hgphutjb.github.io/repo/icons/com.puc.battle27.png
 Depiction: https://hgphutjb.github.io/repo/depictions/web/com.puc.battle27.html
 SileoDepiction: https://hgphutjb.github.io/repo/depictions/com.puc.battle27.json
-Description: iOS 15+ style battery icon (charging bolt, low power yellow, low battery red) for iOS 12
-Installed-Size: 116
+Description: iOS 15 / iOS 26 style battery, signal and Wi-Fi icons (charging bolt, low power yellow, low battery red) for iOS 12, with a Settings page
+Installed-Size: 252
 
 Package: com.puc.claudemini
 Version: 0.8.0-36-70

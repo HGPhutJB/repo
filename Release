@@ -6,16 +6,16 @@ Codename: ios
 Architectures: iphoneos-arm
 Components: main
 Description: Repo của PucPucPuc: tweak 2712 (giao diện iOS 26 cho iOS 12)
-Date: Tue, 08 Dec 2026 16:28:23 UTC
+Date: Thu, 17 Dec 2026 04:00:47 UTC
 MD5Sum:
- 1d895df3efa3b63d6eaf6507d865b015 13687 Packages
- 6c927f1f1d05499c38ac5d790802e67e 3956 Packages.gz
- daeea25564da040a585e344849a4ba5f 3916 Packages.bz2
+ 832829bf84bc0ece8a9cee1fdccf9672 14532 Packages
+ 8d6c9ed7b8ccfc5855fdd829b2263e7b 4295 Packages.gz
+ ec3b0a11b41959bc14fac92fd7235ed0 4144 Packages.bz2
 SHA1:
- dc3991db94ef84b883ed64ac131e08e1d590e1f2 13687 Packages
- 9e3dc79872c27c3e7f7bac8416a7989a8e7aaff9 3956 Packages.gz
- cedfdd1aa87a259b1c29a4cd083bb42545fafa62 3916 Packages.bz2
+ 59b64ad3420f3379b65eb2de40adc602322975d1 14532 Packages
+ 0ec1b725655b9bf5a318fa41a51a5c0092f1bfd3 4295 Packages.gz
+ 0c4b9de34dbc736009856eba9dc1b713bba9de1c 4144 Packages.bz2
 SHA256:
- afe0416f073f6d33bb49d0effb0585de02eb1d15cc4dded972ec0b6f59fe0177 13687 Packages
- 8c802ef067c32cef11bf15eed670d8235fc3783be0e087beab9971c2442bfa25 3956 Packages.gz
- 3c1abc537e8b31efe6b981b170356baa560243bce1f7c7a4c8163fb62f3878bd 3916 Packages.bz2
+ 319a1805f261a5d7e3bf4671e6fa86f75bb4e1eec136eb8ca1fa01970bf94a76 14532 Packages
+ a0839c42d37c0836fd6b7a11004aaeea8cda8eb8a22c8a3918a00709073223f8 4295 Packages.gz
+ 92ab02c1fda24d2eab3c6ff500127b36a69a64264bae2cc38d935ee2ae929fb9 4144 Packages.bz2
