@@ -75,6 +75,26 @@ Depiction: https://hgphutjb.github.io/repo/depictions/web/com.puc.claudemini.htm
 SileoDepiction: https://hgphutjb.github.io/repo/depictions/com.puc.claudemini.json
 Description: Lightweight Gemini and Claude AI chat client for iOS 12+ (rootful) with skins, dark mode, chat wallpapers and alternate app icons. Bring your own API key.
 
+Package: com.puc.duohome
+Version: 1.3.0
+Architecture: iphoneos-arm
+Maintainer: puc
+Depends: mobilesubstrate, preferenceloader, firmware (>= 12.0), firmware (<< 13.0)
+Conflicts: com.dev.foldhome12
+Replaces: com.dev.foldhome12
+Filename: debs/com.puc.duohome_1.3.0_iphoneos-arm.deb
+Size: 63462
+MD5sum: feaa60e77972cff97e0fffbf5df3029c
+SHA1: 87dc551e3eff7c701a28380b47abd8699b7dd1a1
+SHA256: 8fcf9443d54b8f618144d120e9fe6adaa49c182e8f7378e43700ff85e2ebc741
+Section: 2712
+Name: DuoHome
+Author: puc
+Icon: https://hgphutjb.github.io/repo/icon.png
+Depiction: https://hgphutjb.github.io/repo/depictions/web/com.puc.duohome.html
+SileoDepiction: https://hgphutjb.github.io/repo/depictions/com.puc.duohome.json
+Description: Màn hình chính kiểu iPhone Duo cho iOS 12: lưới 3 cột, dock dọc, status bar Duo có hoạt ảnh khi vào app. Dùng chung với HS Widgets và Battle27.
+
 Package: com.puc.mochyios
 Version: 0.20.8
 Architecture: iphoneos-arm
@@ -92,6 +112,28 @@ Icon: https://hgphutjb.github.io/repo/icons/com.puc.mochyios.png
 Depiction: https://hgphutjb.github.io/repo/depictions/web/com.puc.mochyios.html
 SileoDepiction: https://hgphutjb.github.io/repo/depictions/com.puc.mochyios.json
 Description: Music player for iOS 12+ (rootful), a Swift port of Mochy Music. Search and stream from YouTube Music, background playback and lock screen controls.
+
+Package: com.puc.pucstore
+Version: 1.3.0
+Architecture: iphoneos-arm
+Maintainer: puc
+Depends: firmware (>= 12.0), firmware (<< 13.0), cy+cpu.arm64, mobilesubstrate, ldid
+Conflicts: ai.akemi.appsyncunified, net.angelxwind.appsyncunified, com.cannathea.afc2d-arm64, us.hackulo.appsync50, us.hackulo.appsync50plus, com.hackyouriphone.appsync7, com.teiron.ppsync, appsync50plus2.25pp, com.linusyang.appsync, com.sull.appsyncunified, com.sull.appsyncunifiedbeta, com.xsellize.appsync50, com.xsellize.appsync50plus, appsync50plus.178, appsync50plus2.178, cydia.net.angelxwind.appsyncunified, com.ifucker.appsync, com.sexyphonetech.appsyncunified, appsyncunifiedofficial, org.digbick.asufixed, cn.mingmei.asu623517234615234813, technology.goated.appsync, technology.goated.appsyncunified, vaginalfisting.appsynctool, science.xnu.substitute, akemi.appsink, akemi.appsyncunifed, akemi.appsyncunifed2, akemi.appsyncunifedpatched, appsyncpatched, appsyncrootless, weaponized.autism.technology.appsyncunified, ellekit (< 1.1), com.saurik.afc2d, net.angelxwind.afc2d-arm64, com.mrmadtw.afc2forios11, repo.feng.afc2add11, us.scw.afctwoadd, net.angelxwind.afc2ios70, afc2.25pp, afc2.25pp7, afc2.91, app.taig.afc2
+Replaces: ai.akemi.appsyncunified, net.angelxwind.appsyncunified, com.cannathea.afc2d-arm64, us.hackulo.appsync50, com.saurik.afc2d, net.angelxwind.afc2d-arm64, com.mrmadtw.afc2forios11, repo.feng.afc2add11, us.scw.afctwoadd, net.angelxwind.afc2ios70, afc2.25pp, afc2.25pp7, afc2.91, app.taig.afc2
+Provides: ai.akemi.appsyncunified (= 116.0), com.cannathea.afc2d-arm64 (= 1.2.1), appsync, net.angelxwind.appsyncunified, com.saurik.afc2d, net.angelxwind.afc2d-arm64, com.mrmadtw.afc2forios11, repo.feng.afc2add11, us.scw.afctwoadd, net.angelxwind.afc2ios70, afc2.25pp, afc2.25pp7, afc2.91, app.taig.afc2
+Filename: debs/com.puc.pucstore_1.3.0_iphoneos-arm.deb
+Size: 118296
+MD5sum: 86da1aba33455c93ce1df9bfdebb44e1
+SHA1: f4d041866074419185b528142a096f033676e099
+SHA256: b5991f346231eb182db3361ab0a564710d404949d968aa8f493407e033015a80
+Section: Ứng dụng
+Name: pucstore
+Author: puc
+Icon: https://hgphutjb.github.io/repo/icons/com.puc.pucstore.png
+Depiction: https://hgphutjb.github.io/repo/depictions/web/com.puc.pucstore.html
+SileoDepiction: https://hgphutjb.github.io/repo/depictions/com.puc.pucstore.json
+Description: IPA installer for jailbroken iOS 12, with AppSync Unified and AFC2 built in.
+Installed-Size: 432
 
 Package: com.tomaszpoliszuk.magsafecontroller
 Version: 1.1.4
