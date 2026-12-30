@@ -81,10 +81,10 @@ Architecture: iphoneos-arm
 Maintainer: puc <puc@users.noreply.github.com>
 Depends: firmware (>= 12.2)
 Filename: debs/com.puc.mochyios_0.20.8_iphoneos-arm.deb
-Size: 3733258
-MD5sum: 082106be73292758e26ad2d558082674
-SHA1: 5d41b78c4b15ad91ccaffcb5cff2120fac2cfe21
-SHA256: f1f787630d05484963c947a0342594b7cb6576de414e27d5fa87ce04ad7a6d2f
+Size: 3733272
+MD5sum: 1b3a92cac6eb87bdd723aedd5c82a20b
+SHA1: e55b2310c23d1aa434c2ac493e38f8206dd1f0d2
+SHA256: 55af9fa8fdaf016edc78e078e741811ca4c47a4ddfb5ad9dbe3f8396288f9a8a
 Section: Ứng dụng
 Name: Mochy Remake
 Author: puc <puc@users.noreply.github.com>
