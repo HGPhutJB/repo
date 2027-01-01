@@ -1,3 +1,25 @@
+Package: com.bazik1337.ios2627anims
+Version: 1.5.4+ios12
+Architecture: iphoneos-arm
+Maintainer: bazik1337
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 12.0)
+Conflicts: com.bazik1337.ios27animsreborn, com.bazik.codexgenie27, com.bazik.genie27
+Replaces: com.bazik.codexgenie27
+Filename: debs/com.bazik1337.ios2627anims_1.5.4-ios12_iphoneos-arm.deb
+Size: 93354
+MD5sum: ee65f1a09ef9afed627513c8b534d38e
+SHA1: 4c6c619f686bb1975e7ad2a200c32aa8c2983f89
+SHA256: eb9fe67f1a9fed1cfec6f869fc99ea594c4ffd4f69d3f2092efc5df628c3c149
+Section: Khác
+Name: iOS 27 Animations (iOS 12)
+Author: bazik1337 (@bazik1337)
+Icon: https://hgphutjb.github.io/repo/icons/com.bazik1337.ios2627anims.png
+Depiction: https://hgphutjb.github.io/repo/depictions/web/com.bazik1337.ios2627anims.html
+SileoDepiction: https://hgphutjb.github.io/repo/depictions/com.bazik1337.ios2627anims.json
+Description: Hieu ung mo/dong ung dung kieu iOS 27 (Genie CAMeshTransform) va bieu tuong bay Trung tam thong bao - ban chuyen goc cho iOS 12 (rootful arm64, ho tro ca may phim Home lan cu chi).
+Homepage: https://t.me/ba31k_tweaks
+Installed-Size: 382
+
 Package: com.cokepokes.appstoreplus
 Version: 2.3.15-7
 Architecture: iphoneos-arm

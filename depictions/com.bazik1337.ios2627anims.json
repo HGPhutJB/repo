@@ -1,0 +1,46 @@
+{
+ "minVersion": "0.1",
+ "class": "DepictionTabView",
+ "tintColor": "#7B68EE",
+ "tabs": [
+  {
+   "tabname": "Chi tiết",
+   "class": "DepictionStackView",
+   "views": [
+    {
+     "class": "DepictionSubheaderView",
+     "title": "Hiệu ứng mở/đóng app kiểu iOS 27",
+     "useBoldText": true,
+     "useBottomMargin": false
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "Tweak gốc: **iOS 27 Animations** của bazik1337 — bản chuyển riêng cho iOS 12.\n\nHiệu ứng mở/đóng ứng dụng kiểu Genie (CAMeshTransform) và biểu tượng bay vào Trung tâm thông báo kiểu iOS 27, hỗ trợ cả máy có phím Home lẫn cử chỉ. Cài đặt nằm ở **Cài đặt › iOS 27 Animations**.\n\nKênh Telegram tác giả: [t.me/ba31k_tweaks](https://t.me/ba31k_tweaks)",
+     "useSpacing": true
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionTableTextView",
+     "title": "Tác giả",
+     "text": "bazik1337"
+    },
+    {
+     "class": "DepictionTableTextView",
+     "title": "Phiên bản",
+     "text": "1.5.4 (bản iOS 12)"
+    },
+    {
+     "class": "DepictionTableTextView",
+     "title": "Hỗ trợ",
+     "text": "iOS 12+ · arm64 · rootful"
+    },
+    {
+     "class": "DepictionSpacerView",
+     "spacing": 16
+    }
+   ]
+  }
+ ]
+}
