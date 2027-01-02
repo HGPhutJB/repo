@@ -118,15 +118,15 @@ SileoDepiction: https://hgphutjb.github.io/repo/depictions/com.puc.duohome.json
 Description: Màn hình chính kiểu iPhone Duo cho iOS 12: lưới 3 cột, dock dọc, status bar Duo có hoạt ảnh khi vào app. Dùng chung với HS Widgets và Battle27.
 
 Package: com.puc.mochyios
-Version: 0.20.8
+Version: 0.20.9
 Architecture: iphoneos-arm
 Maintainer: puc <puc@users.noreply.github.com>
 Depends: firmware (>= 12.2)
-Filename: debs/com.puc.mochyios_0.20.8_iphoneos-arm.deb
-Size: 3733272
-MD5sum: 1b3a92cac6eb87bdd723aedd5c82a20b
-SHA1: e55b2310c23d1aa434c2ac493e38f8206dd1f0d2
-SHA256: 55af9fa8fdaf016edc78e078e741811ca4c47a4ddfb5ad9dbe3f8396288f9a8a
+Filename: debs/com.puc.mochyios_0.20.9_iphoneos-arm.deb
+Size: 3795654
+MD5sum: 92e531581cf6b3d5183dc37b96087bb0
+SHA1: 140226b058ff640675e9857397fe572291622707
+SHA256: fd926b4063f7315feec8903dccf42171ffacfcccabe0fa8e15d08f8f40d4176e
 Section: Ứng dụng
 Name: Mochy Remake
 Author: puc <puc@users.noreply.github.com>
